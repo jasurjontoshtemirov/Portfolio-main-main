@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Uzum market",
+    "desc": "A Full-Stack clone of Vine Marketplace built using Nodejs and Vuejs.",
+    "image": "instagrammern1",
+    "category": "mern",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Admin Panel",
+    "desc": "Admin control panel for web site. It uses Nodejs and Vuetfy",
+    "image": "flipkartmern",
+    "category": "mern",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Nest-shop",
+    "desc": "Nest Shop online store is written with vuetfy and nodejs",
+    "image": "resumegen",
+    "category": "mern",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "ERP",
+    "desc": "Full-Stack Project Dashboard, a collection of projects built in Vuejs.",
+    "image": "reactprocjects",
+    "category": "lamp",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Portfolio Website",
+    "desc": "Personal Portfolio Website. Don't Need Much Info About It, Just Scroll Down. You're Here Only!",
+    "image": "portfolio",
+    "category": "basicweb",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/jasurjontoshtemirov"
+    }
+  },
+  {
+    "name": "Weather",
+    "desc": "A program for generating weather information. This website is written in vuejs. It provides detailed weather information.",
+    "image": "weather",
+    "category": "basicweb",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "IT Center",
+    "desc": "A web site has been created for the IT Center where you can get information about the IT Center. This web site is written using html css and javascript",
+    "image": "ITCenter",
+    "category": "lamp",
+    "links": {
+      "view": "https://bulungur-it-center.netlify.app/",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Stars Erath",
+    "desc": "A web site has been created for the Stars Erath where you can get information about the Stars Erath. This web site is written using html css and javascript",
+    "image": "StarsErath",
+    "category": "lamp",
+    "links": {
+      "view": "https://starsearth.netlify.app/",
+      "code": "#"
+    }
+  }
+]
